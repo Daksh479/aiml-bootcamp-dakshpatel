@@ -1,0 +1,51 @@
+product_id,product_name,category,price
+P001,Laptop,Electronics,55000
+P002,Wireless Mouse,Accessories,800
+P003,Keyboard,Accessories,1800
+P004,Monitor,Electronics,12000
+P005,USB-C Hub,Accessories,2200
+P006,Headphones,Audio,3500
+P007,Webcam,Electronics,2800
+P008,Printer,Office Equipment,9500
+P009,External SSD,Storage,6500
+P010,Desk Lamp,Office Equipment,1500
+P011,Office Chair,Furniture,8500
+P012,Notebook,Stationery,80
+P013,Water Bottle,Lifestyle,500
+P014,Backpack,Bags,2200
+P015,Phone Stand,Accessories,450
+P016,Tablet,Electronics,28000
+P017,Smartphone,Electronics,42000
+P018,Power Bank,Accessories,1800
+P019,HDMI Cable,Accessories,350
+P020,Bluetooth Speaker,Audio,2600
+P021,Router,Networking,3200
+P022,Microphone,Audio,4200
+P023,Drawing Tablet,Electronics,5500
+P024,Projector,Electronics,38000
+P025,Flash Drive,Storage,600
+P026,Ethernet Cable,Networking,250
+P027,Mechanical Keyboard,Accessories,4200
+P028,Gaming Mouse,Accessories,1600
+P029,Laptop Stand,Accessories,1100
+P030,Monitor Arm,Accessories,4800
+P031,Desk Mat,Accessories,700
+P032,Wireless Charger,Accessories,1300
+P033,Smart Watch,Wearables,6500
+P034,Fitness Band,Wearables,2400
+P035,Tripod,Accessories,900
+P036,Ring Light,Lighting,1200
+P037,Scanner,Office Equipment,14500
+P038,Paper Shredder,Office Equipment,5200
+P039,Label Maker,Office Equipment,2100
+P040,Calculator,Stationery,350
+P041,Pen Set,Stationery,250
+P042,Whiteboard,Office Equipment,1800
+P043,Filing Cabinet,Furniture,12500
+P044,Desk Organizer,Office Equipment,650
+P045,Surge Protector,Accessories,1100
+P046,MicroSD Card,Storage,750
+P047,Portable SSD,Storage,7200
+P048,Graphics Card,Computer Components,48000
+P049,CPU Cooler,Computer Components,2800
+P050,Docking Station,Accessories,6800
